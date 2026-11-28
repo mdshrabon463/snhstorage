@@ -1,0 +1,6 @@
+{
+  "name": "SNH Storage",
+  "description": "Personal cloud storage and file management application powered by your own Telegram account and TDLib.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
